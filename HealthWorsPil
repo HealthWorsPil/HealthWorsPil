@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Submit Review – HealthWorsPil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Submit Your Review</h2>
+
+<form>
+  <input type="text" placeholder="Product Name" required><br>
+  <select required>
+    <option>⭐</option>
+    <option>⭐⭐</option>
+    <option>⭐⭐⭐</option>
+    <option>⭐⭐⭐⭐</option>
+    <option>⭐⭐⭐⭐⭐</option>
+  </select><br>
+  <textarea placeholder="Write your review" required></textarea><br>
+  <button type="submit">Submit</button>
+</form>
+
+<p>*Reviews are manually approved</p>
+
+</body>
+</html>
